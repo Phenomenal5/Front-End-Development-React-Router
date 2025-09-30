@@ -33,7 +33,7 @@ Each movie has the following attributes:
 
 1. **Clone the repository:**
    ```
-   git clone <repository-url>
+   git clone https://github.com/Phenomenal5/Front-End-Development-React-Router.git
    cd react-movie-app
    ```
 2. **Install Dependencies:**
